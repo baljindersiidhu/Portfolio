@@ -1,0 +1,652 @@
+*{
+    margin: 0;
+    padding: 0;
+      /* box-sizing: border-box; */
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      scroll-behavior: smooth;
+}
+
+
+#wrapper{
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+     
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    
+}
+.logo-text{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 28px;
+    margin-left: -1.5rem;
+}
+.logo{
+    width: 80px;
+    
+
+}
+.logo-container{
+    display: flex;
+    align-items: center;
+}
+.nav-items{
+    display: flex;
+    gap: 1rem;
+    padding: 0 4rem;
+}
+.nav-items div{
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    color: black;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.nav-items div:hover{
+    transition: 1s;
+    font-weight:bold; 
+}
+
+.hero-section{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:4rem auto ;
+    padding: 0 1rem;
+    padding-bottom: 8rem;
+    gap: 5rem;
+}
+
+.faded-text{
+    position: absolute;
+    user-select: none;
+    
+    font-size: 7em;
+    color:rgb(231,231,231) ;
+    bottom: -12.6%;
+    left: -5%;
+    font-weight: bold;
+    transition: all 3s;
+
+}
+.hero-section-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+}
+.hero-section-heading{
+    font-size:35px ;
+    font-weight:500 ;
+    color: #343d68;
+}
+
+.role{
+    font-weight: 800;
+    color: #4e45d5;
+}
+
+.hero-section-sub-heading{
+    font-size:45px ;
+    line-height: 45px;
+}
+.hero-section-description{
+    font-weight: 500;
+    width: 70%;
+    margin-top: 1rem;
+}
+
+.pink_btn{
+    background-color:#e84949;
+    padding: 1rem;
+    color: white;
+    font-size: 18px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index:  1;
+    width: 300px;
+    
+}
+
+.pink_btn::after{
+
+content: "";
+background-color: #1f1f1f;
+position: absolute;
+top: 0;
+bottom:0;
+left: 0;
+right: 0;
+transform: scaleX(0);
+transform-origin:left;
+transition: all 1s;
+z-index: -1;
+}
+
+.pink_btn:hover::after{
+    transform: scaleX(1);
+    color: #1f1f1f;
+}
+
+.hero-section-right{
+    position: relative;
+}
+.absolute{
+    position: absolute;
+}
+.user-img{
+    padding: 2.5rem;
+    filter: grayscale(1);
+    transition: all 1s;
+    animation: scaleimg 5s linear infinite;
+    z-index: -1;
+    
+
+}
+.user-img img{
+    height: 500px;
+}
+
+@keyframes scaleimg{
+    0%{
+        filter: grayscale(0);
+        transform: scale(1);
+
+
+    }
+
+    50%{
+        transform: scale(1.1);
+        filter: grayscale(1);
+        box-shadow: 3px 3px 10px black;
+    }
+    100%{
+        transform: scale();
+        filter: grayscale(0);
+        transition: 2s;
+    }
+}
+
+.icon-dot{
+    z-index: 10;
+    bottom: 1rem;
+    right: 0;
+    animation:dotanimation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+}
+@keyframes dotanimation{
+
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+
+}
+.icon-cube{
+    z-index: 10;
+    top: -0.8rem;
+    right: 1rem;
+    
+     animation:cubeanimation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes cubeanimation{
+
+    0%{
+        transform: rotateY(0);
+    }
+
+    50%{
+        transform: rotateY(180deg)  translateY(-15px);
+           
+    }
+    100%{
+        transform: rotateY(0);
+        
+    }
+
+}
+.icon-circle{
+    z-index: 10;
+    bottom: 0rem;
+    left: -2%;
+     animation:shake-effect;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes shake-effect{
+    0%{
+        bottom: 0rem;
+    left: -2%;
+
+    }
+
+    50%{
+        
+    left: 2%;
+        bottom: 10%;
+    }
+   
+}
+.icon-zigzags{
+     z-index: 10;
+    top: 0rem;
+    left: -2%;
+     animation:shake-effect;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+.icon-plus{
+    z-index: 10;
+     top: -0.8rem;
+    left: 50%;
+     animation:shake-effectplus;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+
+}
+
+@keyframes shake-effectplus{
+    50%{
+        top: 3%;
+        left: 48%;
+    }
+}
+
+.project-section{
+    background-color: rgb(231,231,231);
+    margin-top: 4rem;
+
+}
+:root{
+    --bgorange:#e84949;
+}
+.page-header{
+    color:var(--bgorange) ;
+    font-size: 90px;
+    text-align: center;
+    padding: 30px;
+}
+.project-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.project-card{
+    width:90%;
+    height: 550px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    box-shadow: 0px 0px 40px;
+    background-image: url(projects/supercar-bugatti-chiron-zphejpjf9tchntnz.webp);
+}
+
+.project-card::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #1f1f1f9a;
+    transform: scaleX(1);
+    z-index: 0;
+}
+
+.project-card::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+     left: 0;
+    right: 0;
+    background: linear-gradient(45deg,#343d68,#343d68be,#343d687c);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: .5s;
+    z-index: 1;
+
+}
+.project-card:hover::before{
+    transform: scaleX(1) ;
+}
+
+.project-number{
+    position: absolute;
+    font-size: 200px;
+    font-weight: 600;
+    color: white;
+    z-index: 10;
+    display: none;
+ 
+}
+.project-card:hover .project-number{
+    display: block;
+    transition: all .2s;
+
+}
+.project-number-left{
+    right: -40px;
+    top: -45px;
+}
+
+.project-number-left::before{
+    transform: scale(0);
+}
+.project-number-left:hover{
+    transform: scale(1.2);
+}
+.project-number-right{
+    left: -40px;
+    top: -45px;
+
+}
+
+.project-content{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 2em;
+    bottom: 20%;
+    z-index: 20;
+    gap: 1em;
+    transition: 0.5s;
+}
+.project-content-left{
+    left: 10%;
+}
+
+.project-content-right{
+    right: 10%;
+}
+
+.project-skills-container{
+    width: 60%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.project-skill{
+    width:40px ;
+}
+.project-heading{
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 3rem;
+
+}
+.project-subheading{
+    width: 70%;
+    font-size: 16px;
+    font-style: italic;
+}
+.btn-group{
+    display: flex;
+    flex-direction: row;
+    gap: .9rem;
+    align-items: center;
+  
+}
+.btn-project:hover{
+    border: none;
+    
+
+}
+.icon{
+    cursor: pointer;
+    color: white;
+    font-size: 35px;
+
+}
+.icon:hover{
+    color: #e84949;
+    transition: color .3s;
+}
+
+.project-card:hover .project-content {
+    transform: scale(1.1);
+    transition: .2s;
+}
+
+#project2{
+    margin-left: 120px;
+    background-image: url(youtube.jpg);
+}
+#project3{
+    
+    background-image: url(ishatattva.jpeg);
+}
+#project4{
+      margin-left: 120px;
+    background-image: url(Screenshot\ 2025-11-13\ 191027.png);
+}
+.skills-container{
+ 
+    display: flex;
+    padding: 5rem;
+    position: relative;
+   
+    gap: 30px;
+    
+
+}
+
+.skill-container-left{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+
+}
+.skill-container-right{
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    position: relative;
+    gap: 2rem;
+    justify-content: center;
+
+
+}
+.skill-fade-text{
+    user-select: none;
+    font-size:15rem;
+    font-weight: bold;
+    position:absolute;
+    color: rgb(231,231,231);
+    bottom: -34.5%;
+    right: -25%;
+    overflow-y: hidden;
+   
+    
+
+}
+
+.blob-style{
+    position: absolute;
+    z-index: -1;
+    top: 20%;
+    left: 50%;
+    animation: blobanimate 60s linear infinite;
+}
+@keyframes blobanimate {
+    50%{
+        top: 54%;
+        left:-24%
+    }
+
+    
+}
+
+.skills-logo{
+    width: 90px;
+    height: 90px;
+    transition: all .5s;
+}
+.skills-logo:hover{
+    transform: scale(1.3);
+}
+.skill-heading{
+    color: #e84949;
+    font-size: 50px;
+    font-weight: light;
+    line-height: 50px;
+}
+.caps{
+    font-size: 90px;
+    font-weight:bold ;
+}
+
+.skill-subheading{
+    margin-top: 1rem;
+    text-align: justify;
+    width: 85%;
+
+}
+.skill-subheading p{
+    margin: 10px;
+
+}
+
+.contact-us-form-containner{
+
+    width: 100%;
+    background-color: rgb(231,231,231);
+    display: flex;
+    flex-direction: row;
+    margin-top:150px 
+    ;
+    align-items: center;
+}
+
+.contact-us-heading{
+    color: #e84949;
+    font-size:5rem ;
+    padding-top: 2rem ;
+    font-weight: 500;
+}
+.contact-us-subheading{
+    font-size: 3rem;
+    font-weight: 200;
+    color: #343d68aa;
+    text-transform: capitalize;
+}
+.contact-us-form-containner{
+    
+    
+
+
+}
+.form{
+    display: flex;
+     margin-top:10px ;
+   margin-left: 170px;
+    flex-direction: column;
+}
+.formfield-container{
+    width: 100%;
+
+}
+.formfield{
+    font-size: 18px;
+    width: 100%;
+    height: 42px;
+    padding: 0 3rem;
+    border-radius: 5px;
+    margin: 17px;
+    box-shadow: 2px 2px 10px #1f1f1f;
+    border: none;
+}
+
+.formfield-textarea{
+    height: auto;
+    padding-top: 1rem;
+    border: none;
+}
+
+#submit-btn{
+    border: none;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    transition: 1s;
+
+}
+#submit-btn:hover{
+    scale: 0.9;
+    
+         
+}
+ footer{
+    position: relative;
+    margin-top: -1px;
+    background-color: #343d68;
+    padding: 5rem;
+
+ }
+ .footer-wrapper{
+    display: flex;
+    gap: 1rem;
+    padding: 1.2rem;
+    justify-content: space-between;
+    align-items: center;
+ }
+ .footer-faded-text{
+    position: absolute;
+    left: 0;
+  bottom: 0;
+    color: #535c87;
+    user-select: none;
+    font-size: 5rem;
+ }
+
+ .link-wrapper{
+    display: flex;
+    gap:1.2rem;
+ }
+
+ .link-wrapper div a{
+    color: white;
+    text-decoration:none;
+    transition: all .6s;
+    
+
+ }
+ .link-wrapper div a:hover{
+    color: #e84949;
+    text-decoration: none;
+ }
+
+ .icon-wrapper{
+    display: flex;
+    gap: 1rem;
+ }
